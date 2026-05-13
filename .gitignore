@@ -1,0 +1,24 @@
+# Secrets / local config — only the example template is committed.
+config.py
+.env
+.env.bak
+
+# Local DB
+*.db
+*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Voice cache
+voice_*.ogg
+/tmp/voice_*.ogg

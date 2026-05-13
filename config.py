@@ -1,22 +1,7 @@
-"""
-=============================================================================
-  config.py — single source of truth for ALL bot configuration.
 
-  Edit the values below and run `python3 bot.py`. No .env file, no env vars,
-  no extra steps — just open this file in any editor and fill in your tokens.
-
-  ─────────────────────────────────────────────────────────────────────────
-  IMPORTANT: This file is in .gitignore so your real tokens never land on
-  GitHub. The repo ships with config.example.py — copy that file:
-
-      cp config.example.py config.py
-
-  Then edit config.py with your values.
-  ─────────────────────────────────────────────────────────────────────────
-"""
 
 # ─── REQUIRED: Telegram bot token (from @BotFather) ─────────────────────────
-TELEGRAM_BOT_TOKEN = "8555466255:AAEx5A1Fm7Uzaiq5j0d7eM8zUEHEQLDexX8"
+TELEGRAM_BOT_TOKEN = ""
 
 # ─── REQUIRED: Groq API keys ────────────────────────────────────────────────
 # Multi-key rotation: list multiple keys for automatic 429 fallback. Get
@@ -24,7 +9,7 @@ TELEGRAM_BOT_TOKEN = "8555466255:AAEx5A1Fm7Uzaiq5j0d7eM8zUEHEQLDexX8"
 #
 # Example:
 #   GROQ_API_KEYS = ["gsk_aaa...", "gsk_bbb...", "gsk_ccc..."]
-GROQ_API_KEYS: list[str] = ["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"]
+GROQ_API_KEYS: list[str] = [""]
 
 # ─── OPTIONAL: stickers ─────────────────────────────────────────────────────
 # Send a sticker to your bot to get its file_id (e.g. via @username_to_id_bot
@@ -44,7 +29,7 @@ STICKER_RATE = 0.05
 # ─── OPTIONAL: admin user IDs ───────────────────────────────────────────────
 # Telegram user IDs that can run /addmeme, /listmemes, /delmeme, /fetchmemes.
 # Find your ID by messaging @userinfobot.
-ADMIN_IDS: list[int] = [5048281046]
+ADMIN_IDS: list[int] = []
 
 # ─── OPTIONAL: self-eval pass ───────────────────────────────────────────────
 # Adds an LLM "is this reply on-tone?" check before every reply. Doubles
